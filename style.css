@@ -1,0 +1,50 @@
+h1{
+    font-style:normal;
+    color:rgb(1, 44, 81) ;
+    alignment-baseline: central;
+    text-align: center;
+    background-size: contain;
+    font-size: 94px;
+    font-weight: bold;
+
+}
+p{
+    font-style: oblique;
+    font-size: 30px;
+    text-align: center;
+    text-decoration: wavy;
+    text-decoration: dashed;
+    margin-left: 60px;
+    margin-right: 60px;
+}
+.pic{
+    border-radius: 20%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 300px ;
+    height: 320px;
+    border-style: solid;
+    border-color: rgb(0, 0, 14);
+    margin-bottom: 0%;
+}
+h4{
+    text-align: center;
+    font-size:47px;
+    font-weight: bold;
+    color: rgb(54, 2, 110);
+    margin-bottom: 0px;
+
+}
+body{
+    background:linear-gradient(#F7D1CD,#E8C2CA,#D1B3C4,#B392AC,#735D78);
+   margin:0;
+}
+h5{
+    text-align: center;
+    font-size:35px;
+    font-weight: bold;
+    color: rgb(13, 2, 75);
+    font-style: oblique;
+    margin-bottom: 0pt;
+}
